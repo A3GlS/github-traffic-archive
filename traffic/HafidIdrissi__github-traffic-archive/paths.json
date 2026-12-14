@@ -6373,5 +6373,22 @@
         "uniques": 1
       }
     ]
+  },
+  {
+    "taken_on": "2026-12-14",
+    "rows": [
+      {
+        "path": "/HafidIdrissi/github-traffic-archive",
+        "title": "Overview",
+        "count": 5,
+        "uniques": 3
+      },
+      {
+        "path": "/HafidIdrissi/github-traffic-archive/issues/57",
+        "title": "/issues/57",
+        "count": 1,
+        "uniques": 1
+      }
+    ]
   }
 ]
